@@ -1,5 +1,0 @@
----
-triple:          'arm64-apple-darwin'
-binary-path:     '/Users/alec/macbook/svn/code/C/tmp/hello-world/a'
-relocations:     []
-...
