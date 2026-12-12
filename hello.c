@@ -1,7 +1,8 @@
 #include <stdio.h>
 
-void main(void)
+int main(void)
 {
 	printf("hello,world!\n");
 	printf("github test\n");
+	return 0;
 }
